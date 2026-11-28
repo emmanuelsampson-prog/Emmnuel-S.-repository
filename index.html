@@ -278,6 +278,28 @@ td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
         <figure><img src="assets/grocery-change-maps.jpg" alt="Maps of changes in modeled walking time around each Chicago grocery event" loading="lazy" width="1400" height="1027"></figure>
       </article>
 
+      <article class="paper">
+        <div>
+          <p class="kicker">Spatial analytics</p>
+          <h3><a href="https://emmanuelsampson-prog.github.io/indego-siting/">Where Should Indego Grow? Equity-Aware Siting for Philadelphia’s Bike Share</a></h3>
+          <p class="cite">Emmanuel A. Sampson · Course project, University of Pennsylvania, November 2026</p>
+          <p class="abs">Drawing on 2.9 million Indego trips, SEPTA ridership, City bike lanes, the Census and the OpenStreetMap street network, I sort stations into five usage types and predict ridership with a random forest tested on held-out parts of the city (R² 0.70). Giving need 40% of the weight moves the twenty priority sites from neighborhoods with a median household income of $96,800 to ones with $37,100, at the cost of about a third of the predicted trips.</p>
+          <div class="plinks"><a href="https://emmanuelsampson-prog.github.io/indego-siting/">Project site</a><a href="https://emmanuelsampson-prog.github.io/indego-siting/dashboard.html">Dashboard</a><a href="https://emmanuelsampson-prog.github.io/indego-siting/reports/Indego_Full_Report.pdf">Report (PDF)</a><a href="https://github.com/emmanuelsampson-prog/indego-siting">Code and data</a></div>
+        </div>
+        <figure><img src="assets/indego-priority-sites.jpg" alt="Map of predicted demand for new Indego stations in Philadelphia with twenty numbered priority sites" loading="lazy" width="1400" height="924"></figure>
+      </article>
+
+      <article class="paper">
+        <div>
+          <p class="kicker">Spatial analytics</p>
+          <h3><a href="https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/">Mapping Philadelphia’s Tree Canopy with U-Net and Aerial Imagery</a></h3>
+          <p class="cite">Emmanuel A. Sampson · Course project, University of Pennsylvania, November 2026</p>
+          <p class="abs">A U-Net trained on free 2017 NAIP aerial imagery reproduces the City’s 1 m canopy map in held-out parts of Philadelphia with a tree IoU of 0.75, well above a greenness threshold and about a fifth more accurate than Sentinel-2 models at 60 m. On the 2019 and 2022 flights, taken in autumn and spring, the apparent fall in canopy matches the shift in model bias, so leaf-on imagery is what monitoring now requires.</p>
+          <div class="plinks"><a href="https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/">Project site</a><a href="https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/reports/Full_Report_Tree_Canopy_UNet.pdf">Report (PDF)</a><a href="https://github.com/emmanuelsampson-prog/tree-canopy-philadelphia">Code and data</a></div>
+        </div>
+        <figure><img src="assets/tree-canopy-unet.jpg" alt="Map of Philadelphia's tree canopy predicted by a U-Net from 2017 aerial imagery" loading="lazy" width="1400" height="924"></figure>
+      </article>
+
       <div class="areas">
         <div class="area">
           <p class="kicker">Area 1</p>
@@ -312,8 +334,9 @@ td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
           <p>Spatial econometrics, machine learning and remote sensing applied to urban data, to show where needs are greatest and where investment does most good.</p>
           <ul>
             <li><b>Tree canopy from space.</b> Estimating Philadelphia’s tree canopy from Sentinel-2 imagery, comparing machine-learning and deep-learning models. <span class="tag">Current</span></li>
+            <li><b><a href="https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/">Tree canopy from aerial imagery.</a></b> A U-Net that maps Philadelphia’s canopy at 1 m from free NAIP photographs, tested on later flights.</li>
             <li><b>Housing stress and greenness.</b> Evictions and code violations set against vegetation (NDVI) across Philadelphia neighbourhoods. <span class="tag">Current</span></li>
-            <li><b>Bike-share siting.</b> A siting model for Indego stations that weighs demand, transit ridership and bike-lane coverage. <span class="tag">Current</span></li>
+            <li><b><a href="https://emmanuelsampson-prog.github.io/indego-siting/">Bike-share siting.</a></b> An equity-aware siting model for Indego stations that weighs demand, transit ridership and bike-lane coverage.</li>
           </ul>
         </div>
       </div>
@@ -392,7 +415,8 @@ td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
     <div class="container">
       <h2 class="section">News</h2>
       <div class="cards">
-        <article class="card"><time datetime="2026-12-01">December 1, 2026</time><h3>Presenting tree-canopy mapping from Sentinel-2 imagery</h3><p>Final project presentation, AI for Urban Sustainability, University of Pennsylvania.</p></article>
+        <article class="card"><time datetime="2026-12-04">December 4, 2026</time><h3><a href="https://emmanuelsampson-prog.github.io/indego-siting/">Presenting equity-aware siting for Indego bike share</a></h3><p>Final project presentation, Geospatial Data Science in Python, University of Pennsylvania.</p></article>
+        <article class="card"><time datetime="2026-12-01">December 1, 2026</time><h3><a href="https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/">Presenting tree-canopy mapping with U-Net and aerial imagery</a></h3><p>Final project presentation, AI for Urban Sustainability, University of Pennsylvania.</p></article>
         <article class="card"><time datetime="2026-11-17">November 17, 2026</time><h3><a href="https://emmanuelsampson-prog.github.io/grocery-access-chicago/">Report published: grocery closures in Chicago</a></h3><p>Closures, a replacement opening and what they changed for nearby neighborhoods.</p></article>
         <article class="card"><time datetime="2026-11-16">November 16, 2026</time><h3><a href="https://emmanuelsampson-prog.github.io/pharmacy-access-philadelphia/">Report published: pharmacy closures in Philadelphia</a></h3><p>Rite Aid’s 2025 prescription transfers and the modeled walk to the designated pharmacy.</p></article>
       </div>
