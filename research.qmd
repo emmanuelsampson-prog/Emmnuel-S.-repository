@@ -1,0 +1,92 @@
+---
+pagetitle: "Research"
+description: "GeoAI, spatial machine learning, urban mobility, and access to everyday services."
+canonical-url: https://www.emmanuelsampson.com/research.html
+title-block-style: none
+---
+
+::: {.academic-page}
+# Research
+
+My research interests connect GeoAI, spatial interaction, and access to essential services. I am particularly interested in geographic model transfer, the effects of service openings and closures, and causal inference with spatial spillovers.
+
+The projects below include coursework and research reports completed at the University of Pennsylvania.
+
+## Current projects
+
+::: {#tree-canopy .research-entry}
+### Mapping Philadelphia’s tree canopy
+
+*Course project · AI for Urban Sustainability · 2026*
+
+A U-Net trained on 2017 NAIP aerial imagery reproduces Philadelphia’s 1 m tree-canopy map in held-out areas (tree IoU 0.75; F1 0.86). Testing on 2019 and 2022 flights examines how seasonal imagery affects transferability.
+
+[Project](https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/) · [Code](https://github.com/emmanuelsampson-prog/tree-canopy-philadelphia) · [Report PDF](https://emmanuelsampson-prog.github.io/tree-canopy-philadelphia/reports/Full_Report_Tree_Canopy_UNet.pdf)
+
+```{=html}
+<details class="project-details"><summary>Figure and methods</summary>
+<p>The model uses high-resolution aerial imagery with the City’s canopy map as ground truth. Apparent canopy changes on later flights overlap with changes in model bias; seasonal comparability matters before interpreting them as environmental change.</p>
+<figure><img src="assets/tree-canopy-unet.jpg" alt="Philadelphia census tracts colored by predicted tree-canopy coverage" width="1400" height="924" loading="lazy"><figcaption>Predicted tree-canopy coverage in Philadelphia.</figcaption></figure>
+</details>
+```
+:::
+
+::: {#indego .research-entry}
+### Where should Indego grow?
+
+*Course project · Geospatial Data Science in Python · 2026*
+
+An equity-aware siting tool combining 2.9 million trips, SEPTA ridership, Census data, and street networks. A random forest estimates demand, while explicit weighting of neighborhood need changes the locations prioritized for expansion. The model achieves an R² of 0.70 on held-out 2 km spatial blocks.
+
+[Project](https://emmanuelsampson-prog.github.io/indego-siting/) · [Dashboard](https://emmanuelsampson-prog.github.io/indego-siting/dashboard.html) · [Code](https://github.com/emmanuelsampson-prog/indego-siting) · [Report PDF](https://emmanuelsampson-prog.github.io/indego-siting/reports/Indego_Full_Report.pdf)
+
+```{=html}
+<details class="project-details"><summary>Figure and methods</summary>
+<p>Giving neighborhood need 40% of the weight moves twenty priority sites from areas with a median household income of $96,800 to areas with $37,100, at the cost of about one-third of predicted trips. These are modeled priorities, not a record of new station installations.</p>
+<figure><img src="assets/indego-priority-sites.jpg" alt="Existing Indego stations and 20 priority expansion sites in Philadelphia" width="1400" height="924" loading="lazy"><figcaption>Indego stations and priority expansion sites.</figcaption></figure>
+</details>
+```
+:::
+
+::: {#pharmacy .research-entry}
+### When neighborhood pharmacies close
+
+*Research report · Philadelphia · 2026*
+
+A study of pharmacy closures and access in Philadelphia, 2023–2025. An evidence ledger of 41 Rite Aid locations links court filings, company transfer records, and insurer directories to routed access from 62 census-tract origins. Population-weighted modeled walking time rises from 9.0 to 16.0 minutes when prescriptions are transferred to designated recipients.
+
+[Project](https://emmanuelsampson-prog.github.io/pharmacy-access-philadelphia/) · [Code and data](https://github.com/emmanuelsampson-prog/pharmacy-access-philadelphia)
+
+```{=html}
+<details class="project-details"><summary>Figure and methods</summary>
+<p>Walks and drives are compared on a fixed 2025 network between former pharmacies and their designated prescription recipients. These are modeled access changes, not observed patient journeys or estimated causal effects. The report develops a spatial difference-in-differences design for studying actual travel and emissions.</p>
+<figure><img src="assets/pharmacy-transfers.jpg" alt="Former Rite Aid pharmacies in Philadelphia and their designated prescription recipients" width="1400" height="924" loading="lazy"><figcaption>Pharmacy closures and prescription transfers in Philadelphia.</figcaption></figure>
+</details>
+```
+:::
+
+::: {#grocery .research-entry}
+### Grocery closures and neighborhood access
+
+*Research report · Chicago · 2026*
+
+Comparing access before and after grocery-store changes in Chicago, 2021–2025. Store events are checked against USDA SNAP retailer and food-inspection records, then evaluated using the same neighborhood origins. Near Kenwood’s Walmart, modeled walking time increases from 11.5 to 16.1 minutes.
+
+[Project](https://emmanuelsampson-prog.github.io/grocery-access-chicago/) · [Code and data](https://github.com/emmanuelsampson-prog/grocery-access-chicago) · [Report PDF](https://emmanuelsampson-prog.github.io/grocery-access-chicago/outputs/public/Chicago_Grocery_Access_Report.pdf)
+
+```{=html}
+<details class="project-details"><summary>Figure and methods</summary>
+<p>The largest modeled walking-access loss occurs around Kenwood’s Walmart; a replacement opening in Englewood restores proximity lost after a closure. Routed distances describe spatial access, while affordability, service quality, and actual shopping behavior remain separate questions.</p>
+<figure><img src="assets/grocery-change-maps.jpg" alt="Changes in modeled walking time around grocery closures and openings in Chicago" width="1400" height="1027" loading="lazy"><figcaption>Modeled changes in grocery access in Chicago.</figcaption></figure>
+</details>
+```
+:::
+
+## Further coursework
+
+- [Predicting car-free households](https://emmanuelsampson-prog.github.io/MUSA-5080-portfolio/assignments/Assignment4.html): spatial features and cross-validated prediction across Philadelphia.
+- [House prices in Chicago](https://emmanuelsampson-prog.github.io/MUSA-5080-portfolio/assignments/Group%20Jollof/assignment5.html): sale-price models and the geography of prediction errors (group project).
+- [Measuring neighborhood poverty](https://emmanuelsampson-prog.github.io/MUSA-5080-portfolio/assignments/Assignment3.html): changes in tract-level poverty across two Census periods.
+
+[Full coursework portfolio](https://emmanuelsampson-prog.github.io/MUSA-5080-portfolio/assignments/)
+:::

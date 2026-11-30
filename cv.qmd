@@ -1,0 +1,133 @@
+---
+pagetitle: "Curriculum Vitae"
+description: "Education, research preparation, professional experience and service of Emmanuel Amissah Sampson."
+canonical-url: https://www.emmanuelsampson.com/cv.html
+title-block-style: none
+---
+
+::: {.academic-page .cv-page}
+
+# Curriculum vitae
+
+[Download academic CV](assets/Emmanuel_Sampson_Academic_CV.pdf){download="Emmanuel_Sampson_Academic_CV.pdf"}
+
+[Updated November 2026]{.update-note}
+
+::: {.cv-layout}
+::: {.cv-main}
+## Education
+
+::: {.timeline-entry}
+[2026–2027 · Expected May 2027]{.timeline-date}
+
+### University of Pennsylvania
+**Master of Urban Spatial Analytics**<br>
+Stuart Weitzman School of Design · Stuart Weitzman Scholar · STEM-designated program
+
+Current coursework includes statistical and data-mining methods, public-policy analytics, geospatial data science in Python, AI for urban sustainability, and financing climate-resilient city infrastructure.
+
+Planned for spring 2027: Deep Learning with Python; Health Services and Policy Research Methods II: Causal Inference Using Secondary Data; Applied Econometrics II.
+:::
+::: {.timeline-entry}
+[2019]{.timeline-date}
+
+### Lancaster University
+**Master of Business Administration, Distinction**<br>
+Lancaster University Management School
+:::
+::: {.timeline-entry}
+[2015]{.timeline-date}
+
+### London School of Economics and Political Science
+**MSc Development Management**<br>
+Quantitative analysis, economic development policy, and research design.
+:::
+::: {.timeline-entry}
+[2009]{.timeline-date}
+
+### Kwame Nkrumah University of Science and Technology
+**BSc Business Administration, First Class Honours**<br>
+Banking and Finance · Kumasi, Ghana
+:::
+
+## Selected professional experience
+
+::: {.timeline-entry}
+[February 2025–August 2026]{.timeline-date}
+
+### Leica Geosystems · Hexagon
+**Geospatial Regional Manager, East and Central Africa**
+
+Led market strategy, partnerships, and delivery of geospatial technology across mining, government, and construction. Worked with public agencies and technical partners on survey, mapping, and GNSS systems.
+:::
+::: {.timeline-entry}
+[September 2024–January 2025]{.timeline-date}
+
+### Vela Sustainability Technologies
+**Business Development Consultant, Western and Central Africa**
+
+Supported market development for industrial-hygiene and occupational-health software.
+:::
+::: {.timeline-entry}
+[September 2015–December 2023]{.timeline-date}
+
+### Trimble
+**Geospatial Business Development Manager**
+
+Worked across African markets on institutional and funded-project development, geospatial infrastructure, and strategic accounts. Helped secure site permits for CORS networks and supported a $3 million World Bank-funded project in Tanzania.
+:::
+::: {.timeline-entry}
+[May 2021–October 2022]{.timeline-date}
+
+### De La Rue
+**Strategic Account Manager, West and Central Africa**
+
+Managed public-sector and enterprise accounts, including Ghana’s Digital Tax Stamp solution.
+:::
+::: {.timeline-entry}
+[2009–2015]{.timeline-date}
+
+### Development, health, and agriculture
+**Catholic Relief Services · CARE International · AngloGold Ashanti Malaria Control · MTN Ghana**
+
+Co-led Cocoa Life value-chain research and developed procurement and logistics strategy for a five-year, $150 million Global Fund malaria-control project.
+:::
+:::
+
+::: {.cv-sidebar}
+## Research preparation
+
+**Programming**<br>
+Python, R, reproducible analysis
+
+**Spatial analysis**<br>
+GeoPandas, Rasterio, ArcGIS Pro, QGIS, GeoDa, network accessibility, spatial regression
+
+**Applied GeoAI**<br>
+U-Net segmentation, random forests, spatial cross-validation, temporal transfer evaluation
+
+**Methods to deepen**<br>
+Responsible GeoAI, spatiotemporal analysis, causal inference with spatial spillovers
+
+## Awards and fellowships
+
+**2026** · Stuart Weitzman Scholar, University of Pennsylvania
+
+**2026** · Fellow, Institute of Management Consultants, Nigeria
+
+**2025** · Perplexity AI Business Fellowship
+
+**2013** · Staple Trust Bursary, LSE
+
+**2013** · Ambassador E. O. Kolade Scholarship, LSE
+
+## Service
+
+Proctor, University of Pennsylvania
+
+Mentoring students from Ghana pursuing graduate education and scholarships
+
+Member of Penn’s Student Planning Association, Weitzman student association, and Penn African Students Association
+:::
+:::
+:::

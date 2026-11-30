@@ -1,0 +1,75 @@
+---
+pagetitle: "Emmanuel Amissah Sampson"
+description: "Academic website of Emmanuel Amissah Sampson, MUSA candidate at the University of Pennsylvania. Research in GeoAI, spatial analytics, and access to services."
+canonical-url: https://www.emmanuelsampson.com/
+title-block-style: none
+---
+
+::: {.academic-page .about-page}
+# **Emmanuel** Amissah Sampson {.profile-name}
+
+```{=html}
+<span id="main"></span>
+```
+
+::: {.profile}
+```{=html}
+<img class="profile-photo" src="assets/portrait.jpg" alt="Emmanuel Amissah Sampson" width="640" height="800" fetchpriority="high">
+```
+
+Emmanuel Amissah Sampson is a Master of Urban Spatial Analytics candidate in the Department of City and Regional Planning at the University of Pennsylvania’s Stuart Weitzman School of Design. He studies how the location choices of firms and public facilities create spillovers across urban networks, how those choices shape access to everyday services and health care, and how digital technology shapes markets and access to land and services in African cities.
+
+Before Penn, he spent a decade in the geospatial industry, including roles at Trimble and Leica Geosystems. He holds degrees from Lancaster University, LSE, and KNUST, and grew up in Obuasi, Ghana.
+
+His [research](research.qmd), [publications](publications.qmd), [CV](assets/Emmanuel_Sampson_Academic_CV.pdf), and [professional profile](/professional/) are available here. For research or collaboration, please [email him](mailto:sampsone@upenn.edu).
+:::
+
+## Research
+
+Current spatial research and course projects include:
+
+- [Mapping Philadelphia’s tree canopy](research.qmd#tree-canopy): U-Net segmentation and geographic and temporal model transfer.
+- [Equitable bike-share siting](research.qmd#indego): demand prediction and neighborhood need in Indego’s expansion.
+- [Pharmacy access in Philadelphia](research.qmd#pharmacy): access following Rite Aid closures and prescription transfers.
+- [Grocery access in Chicago](research.qmd#grocery): changes in neighborhood access after store openings and closures.
+
+```{=html}
+<span id="publications"></span>
+```
+
+## Selected publications
+
+```{=html}
+<article class="publication">
+<h3 class="paper-title"><a href="https://doi.org/10.54660/IJMOR.2026.5.1.104-111" target="_blank" rel="noopener">Ethical AI in Financial Systems: A Risked-Based Framework for Responsible Innovation</a></h3>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>International Journal of Management and Organizational Research, 5(1), 104–111.</em> 2026.</p>
+<div class="publication-actions"><a href="https://doi.org/10.54660/IJMOR.2026.5.1.104-111" target="_blank" rel="noopener">Read paper</a></div>
+
+</article>
+<article class="publication">
+<h3 class="paper-title"><a href="https://doi.org/10.56201/ijebm.vol.11.no9.2025.pg493.513" target="_blank" rel="noopener">AI, Ethics, and Access: Designing Inclusive Digital Systems for the Next Billion Users</a></h3>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>IIARD International Journal of Economics and Business Management, 11(9), 493–513.</em> 2025.</p>
+<div class="publication-actions"><a href="https://doi.org/10.56201/ijebm.vol.11.no9.2025.pg493.513" target="_blank" rel="noopener">Read paper</a></div>
+
+</article>
+<article class="publication">
+<h3 class="paper-title"><a href="https://doi.org/10.33545/26179210.2025.v8.i1.700" target="_blank" rel="noopener">AI and Financial Inclusion: Analyzing the Impact of Intelligent Systems on Underserved Populations</a></h3>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>International Journal of Financial Management and Economics, 8(1), 606–619.</em> 2025.</p>
+<div class="publication-actions"><a href="https://doi.org/10.33545/26179210.2025.v8.i1.700" target="_blank" rel="noopener">Read paper</a></div>
+
+</article>
+```
+
+[All publications](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?user=JZCHGtMAAAAJ&hl=en)
+
+```{=html}
+<span id="contact"></span>
+```
+
+::: {.profile-links}
+[Email](mailto:sampsone@upenn.edu) · [Google Scholar](https://scholar.google.com/citations?user=JZCHGtMAAAAJ&hl=en) · [GitHub](https://github.com/emmanuelsampson-prog) · [LinkedIn](https://www.linkedin.com/in/emmanuelsampson/)
+:::
+:::

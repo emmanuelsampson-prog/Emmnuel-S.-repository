@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - cv.qmd
+    - 404.qmd
+  resources:
+    - assets/**
+    - site.js
+    - .nojekyll
+    - CNAME
+    - professional/**
+
+website:
+  title: Emmanuel Sampson
+  description: "Emmanuel Amissah Sampson is a MUSA candidate at the University of Pennsylvania researching responsible GeoAI, spatial decision systems, and access to everyday services."
+  site-url: https://www.emmanuelsampson.com
+  favicon: assets/favicon.svg
+  open-graph:
+    image: assets/portrait.jpg
+  search: false
+  navbar:
+    title: false
+    background: light
+    collapse-below: sm
+    pinned: true
+    right:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+      - href: /professional/
+        text: Professional
+  page-footer:
+    center: "© 2026 Emmanuel Amissah Sampson"
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss, theme-light.scss]
+      dark: [darkly, theme.scss, theme-dark.scss]
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    page-layout: full
+    title-block-banner: false
+    title-block-style: none
+    section-divs: false
+    include-in-header: _includes/head.html
+    include-after-body: _includes/scripts.html
+    link-external-newwindow: true
+    lang: en
+
+execute:
+  freeze: auto

@@ -1,0 +1,79 @@
+---
+pagetitle: "Publications"
+description: "Selected publications by Emmanuel Sampson on AI, digital transformation, inclusion and development."
+canonical-url: https://www.emmanuelsampson.com/publications.html
+title-block-style: none
+---
+
+::: {.academic-page}
+# Publications
+
+My published work explores AI governance, financial inclusion, and digital transformation. Current spatial research and course projects are on the [Research](research.qmd) page. See also my [Google Scholar profile](https://scholar.google.com/citations?user=JZCHGtMAAAAJ&hl=en).
+
+```{=html}
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.54660/IJMOR.2026.5.1.104-111" target="_blank" rel="noopener">Ethical AI in Financial Systems: A Risked-Based Framework for Responsible Innovation</a></h2>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>International Journal of Management and Organizational Research, 5(1), 104–111.</em> 2026.</p>
+<div class="publication-actions"><a href="https://doi.org/10.54660/IJMOR.2026.5.1.104-111" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Sampson, E. (2026). Ethical AI in Financial Systems: A Risked-Based Framework for Responsible Innovation. International Journal of Management and Organizational Research, 5(1), 104–111. https://doi.org/10.54660/IJMOR.2026.5.1.104-111</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.56201/ijebm.vol.11.no9.2025.pg493.513" target="_blank" rel="noopener">AI, Ethics, and Access: Designing Inclusive Digital Systems for the Next Billion Users</a></h2>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>IIARD International Journal of Economics and Business Management, 11(9), 493–513.</em> 2025.</p>
+<div class="publication-actions"><a href="https://doi.org/10.56201/ijebm.vol.11.no9.2025.pg493.513" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Sampson, E. (2025). AI, Ethics, and Access: Designing Inclusive Digital Systems for the Next Billion Users. IIARD International Journal of Economics and Business Management, 11(9), 493–513. https://doi.org/10.56201/ijebm.vol.11.no9.2025.pg493.513</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.33545/26179210.2025.v8.i1.700" target="_blank" rel="noopener">AI and Financial Inclusion: Analyzing the Impact of Intelligent Systems on Underserved Populations</a></h2>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>International Journal of Financial Management and Economics, 8(1), 606–619.</em> 2025.</p>
+<div class="publication-actions"><a href="https://doi.org/10.33545/26179210.2025.v8.i1.700" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Sampson, E. (2025). AI and Financial Inclusion: Analyzing the Impact of Intelligent Systems on Underserved Populations. International Journal of Financial Management and Economics, 8(1), 606–619. https://doi.org/10.33545/26179210.2025.v8.i1.700</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.30574/wjarr.2025.27.3.3249" target="_blank" rel="noopener">Digital Sales Transformation in Sub-Saharan Africa: Impacts on Cross-Border Trade and Global Market Integration</a></h2>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong> & E. Narteh-Kofi</p>
+<p class="publication-venue"><em>World Journal of Advanced Research and Reviews, 27(3), 1092–1101.</em> 2025.</p>
+<div class="publication-actions"><a href="https://doi.org/10.30574/wjarr.2025.27.3.3249" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Sampson, E., & Narteh-Kofi, E. (2025). Digital Sales Transformation in Sub-Saharan Africa: Impacts on Cross-Border Trade and Global Market Integration. World Journal of Advanced Research and Reviews, 27(3), 1092–1101. https://doi.org/10.30574/wjarr.2025.27.3.3249</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://www.researchgate.net/publication/396593171_AI-Driven_user_experience_UX_frameworks_to_enhance_trust_and_security_in_US_online_banking" target="_blank" rel="noopener">AI-Driven User Experience (UX) Frameworks to Enhance Trust and Security in U.S. Online Banking</a></h2>
+<p class="publication-authors">B. E. Gokah, E. K. Amoako, S. G. Adom, L. K. Abakah, & <strong>Emmanuel Sampson</strong></p>
+<p class="publication-venue"><em>Finance & Accounting Research Journal, 7(9), 465–478.</em> 2025.</p>
+<div class="publication-actions"><a href="https://www.researchgate.net/publication/396593171_AI-Driven_user_experience_UX_frameworks_to_enhance_trust_and_security_in_US_online_banking" target="_blank" rel="noopener">Paper record</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Gokah, B. E., Amoako, E. K., Adom, S. G., Abakah, L. K., & Sampson, E. (2025). AI-Driven User Experience (UX) Frameworks to Enhance Trust and Security in U.S. Online Banking. Finance & Accounting Research Journal, 7(9), 465–478.</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://www.ijfmr.com/research-paper.php?id=51702" target="_blank" rel="noopener">Optimizing Target Identification in U.S. Capital Market Mergers and Acquisitions Through Artificial Intelligence</a></h2>
+<p class="publication-authors">E. Narteh-Kofi, <strong>Emmanuel Sampson</strong>, E. Hattoh, R. Akingbade, & V. Agbeve</p>
+<p class="publication-venue"><em>International Journal for Multidisciplinary Research, 7(4).</em> 2025.</p>
+<div class="publication-actions"><a href="https://www.ijfmr.com/research-paper.php?id=51702" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Narteh-Kofi, E., Sampson, E., Hattoh, E., Akingbade, R., & Agbeve, V. (2025). Optimizing Target Identification in U.S. Capital Market Mergers and Acquisitions Through Artificial Intelligence. International Journal for Multidisciplinary Research, 7(4). https://www.ijfmr.com/research-paper.php?id=51702</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.56293/IJMSSSR.2024.5044" target="_blank" rel="noopener">Digital Diplomacy: How Technology Is Becoming a Soft Power Tool for Emerging Economies</a></h2>
+<p class="publication-authors"><strong>Emmanuel Sampson</strong> & A. S. Annor</p>
+<p class="publication-venue"><em>International Journal of Management Studies and Social Science Research, 6(3), 370–387.</em> 2024.</p>
+<div class="publication-actions"><a href="https://doi.org/10.56293/IJMSSSR.2024.5044" target="_blank" rel="noopener">Read paper</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Sampson, E., & Annor, A. S. (2024). Digital Diplomacy: How Technology Is Becoming a Soft Power Tool for Emerging Economies. International Journal of Management Studies and Social Science Research, 6(3), 370–387. https://doi.org/10.56293/IJMSSSR.2024.5044</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://www.multidisciplinaryfrontiers.com/uploads/archives/20250517165138_FMR-2025-1-121.1.pdf" target="_blank" rel="noopener">Harnessing Digital Transformation for Africa’s Growth: Opportunities and Challenges in the Technological Era</a></h2>
+<p class="publication-authors">F. Ogundipe, O. I. Bakare, <strong>Emmanuel Sampson</strong>, & A. Folorunso</p>
+<p class="publication-venue"><em>Journal of Frontiers in Multidisciplinary Research, 4(1), 299–308.</em> 2023.</p>
+<div class="publication-actions"><a href="https://www.multidisciplinaryfrontiers.com/uploads/archives/20250517165138_FMR-2025-1-121.1.pdf" target="_blank" rel="noopener">Read PDF</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Ogundipe, F., Bakare, O. I., Sampson, E., & Folorunso, A. (2023). Harnessing Digital Transformation for Africa’s Growth: Opportunities and Challenges in the Technological Era. Journal of Frontiers in Multidisciplinary Research, 4(1), 299–308.</p>
+</article>
+<article class="publication">
+<h2 class="paper-title"><a href="https://doi.org/10.54660/.IJFMR.2022.3.2.146-156" target="_blank" rel="noopener">Technology for a Sustainable Future: Unlocking the Power of Digital Transformation</a></h2>
+<p class="publication-authors">F. Ogundipe, <strong>Emmanuel Sampson</strong>, O. I. Bakare, O. Oketola, & R. A. Yusuf</p>
+<p class="publication-venue"><em>Journal of Frontiers in Multidisciplinary Research, 3(2), 146–156.</em> 2022.</p>
+<div class="publication-actions"><a href="https://www.multidisciplinaryfrontiers.com/uploads/archives/20251007143906_FMR-2025-2-126.1.pdf" target="_blank" rel="noopener">Read PDF</a><button class="copy-citation">Copy citation</button></div>
+<p class="citation-source" hidden>Ogundipe, F., Sampson, E., Bakare, O. I., Oketola, O., & Yusuf, R. A. (2022). Technology for a Sustainable Future: Unlocking the Power of Digital Transformation. Journal of Frontiers in Multidisciplinary Research, 3(2), 146–156. https://doi.org/10.54660/.IJFMR.2022.3.2.146-156</p>
+</article>
+<div id="citation-status" class="visually-hidden" aria-live="polite"></div>
+```
+:::

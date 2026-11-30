@@ -1,0 +1,11 @@
+---
+pagetitle: "Page not found"
+title-block-style: none
+search: false
+---
+
+::: {.academic-page}
+# Page not found
+
+Return to the [home page](index.qmd), [research](research.qmd), or [publications](publications.qmd).
+:::
