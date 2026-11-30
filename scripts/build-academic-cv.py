@@ -137,7 +137,7 @@ story += [group(
     entry('University of Pennsylvania', 'Philadelphia, PA',
           'Master of Urban Spatial Analytics (MUSA); Stuart Weitzman Scholar', 'Expected May 2027'),
     detail('<b>STEM-designated program.</b> Fall 2026: Statistical and Data Mining Methods for Urban Data Analysis; Public Policy Analytics; Geospatial Data Science in Python; AI for Urban Sustainability; Financing Climate-Resilient City Infrastructure.'),
-    detail('<b>Planned, spring 2027:</b> Deep Learning with Python; Health Services and Policy Research Methods II: Causal Inference Using Secondary Data; Applied Econometrics II.'))]
+    detail('<b>Planned, spring 2027:</b> Deep Learning with Python; Health Services and Policy Research Methods II: Causal Inference Using Secondary Data; Applied Econometrics II; Practicum; Introduction to International Development.'))]
 story += [group(entry('Lancaster University', 'Lancaster, UK',
                        'Master of Business Administration (MBA), Distinction', '2019'),
                 detail('<b>Coursework:</b> Business Economics; Operations Management; Business Research and Consultancy; Accounting and Finance for Managers.'))]

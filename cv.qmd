@@ -10,13 +10,13 @@ title-block-style: none
 <h1 class="visually-hidden">Curriculum vitae</h1>
 
 ::: {.cv-actions}
-[Download CV (PDF)](assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-bw){download="Emmanuel_Sampson_Academic_CV.pdf"}
+[Download CV (PDF)](assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-courses){download="Emmanuel_Sampson_Academic_CV.pdf"}
 :::
 
 ```{=html}
 <div id="education" class="cv-document">
-  <object data="assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-bw#pagemode=none&amp;view=FitH" type="application/pdf" width="750" height="1000" aria-label="Emmanuel Amissah Sampson’s curriculum vitae">
-    <p><a href="assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-bw">Open the curriculum vitae as a PDF</a>.</p>
+  <object data="assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-courses#pagemode=none&amp;view=FitH" type="application/pdf" width="750" height="1000" aria-label="Emmanuel Amissah Sampson’s curriculum vitae">
+    <p><a href="assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-courses">Open the curriculum vitae as a PDF</a>.</p>
   </object>
 </div>
 ```
