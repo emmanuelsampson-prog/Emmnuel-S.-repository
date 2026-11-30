@@ -7,7 +7,7 @@ title-block-style: none
 
 ::: {.academic-page .cv-page}
 
-# Curriculum vitae {.visually-hidden}
+<h1 class="visually-hidden">Curriculum vitae</h1>
 
 ::: {.cv-actions}
 [Download CV (PDF)](assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-bw){download="Emmanuel_Sampson_Academic_CV.pdf"}
