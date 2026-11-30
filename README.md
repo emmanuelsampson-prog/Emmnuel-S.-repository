@@ -13,6 +13,12 @@ The website is authored in Quarto. It uses a compact academic layout: a 770 px r
 
 Use `quarto preview` for local review. `_site/` is temporary render output and is ignored by Git.
 
+## Academic CV
+
+The CV page embeds the two-page, black-and-white PDF. Its research profile matches the website biography. The document uses Latin Modern serif fonts, thin section rules, compact bullets, and right-aligned dates.
+
+Edit `scripts/build-academic-cv.py` and run `python scripts/build-academic-cv.py` to regenerate both PDF copies. This requires ReportLab and the `lmodern` font package; set `LM_FONT_ROOT` if the TeX font directory is not `/usr/share/texmf/fonts`. Then render and sync the website as above. Retain the distinctions between completed work, modeled results, and planned training.
+
 ## Files and routes
 
 - `_quarto.yml` — navigation, metadata, canonical domain, and render settings.

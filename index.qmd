@@ -21,7 +21,7 @@ Emmanuel Amissah Sampson is a Master of Urban Spatial Analytics candidate in the
 
 Before Penn, he spent a decade in the geospatial industry, including roles at Trimble and Leica Geosystems. He holds degrees from Lancaster University, LSE, and KNUST, and grew up in Obuasi, Ghana.
 
-His [research](research.qmd), [publications](publications.qmd), [CV](assets/Emmanuel_Sampson_Academic_CV.pdf), and [professional profile](/professional/) are available here. For research or collaboration, please [email him](mailto:sampsone@upenn.edu).
+His [research](research.qmd), [publications](publications.qmd), [CV](assets/Emmanuel_Sampson_Academic_CV.pdf?v=20261130-bw), and [professional profile](/professional/) are available here. For research or collaboration, please [email him](mailto:sampsone@upenn.edu).
 :::
 
 ## Research

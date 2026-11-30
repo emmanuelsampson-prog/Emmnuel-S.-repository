@@ -109,6 +109,13 @@ h1.profile-name strong { font-weight: 700; }
 .timeline-date { color: var(--muted); font-size: 14px; }
 .cv-sidebar { margin-top: 32px; }
 .cv-sidebar p { margin-bottom: 14px; }
+.cv-page { width: min(750px, calc(100% - 40px)); padding-top: 28px; }
+.cv-actions { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+.cv-actions p { margin: 0; }
+.cv-actions a { font-size: 14px; }
+.cv-document { background: #fff; color: #000; }
+.cv-document object { display: block; width: 100%; height: 1000px; border: 0; }
+.cv-document object p { padding: 20px; }
 .nav-footer {
   position: fixed;
   bottom: 0;
