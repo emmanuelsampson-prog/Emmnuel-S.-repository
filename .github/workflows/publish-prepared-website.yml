@@ -1,0 +1,73 @@
+name: Publish prepared Quarto website
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/publish-prepared-website.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-prepared-website
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the website
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Verify and restore the prepared website files
+        shell: bash
+        run: |
+          python - <<'PY'
+          import base64
+          import gzip
+          import hashlib
+          import json
+          from pathlib import Path, PurePosixPath
+
+          parts = [Path(f'.website-publish/part-{i}.txt') for i in range(1, 4)]
+          encoded = ''.join(''.join(p.read_text().split()) for p in parts)
+          archive = base64.b64decode(encoded, validate=True)
+          assert hashlib.sha256(archive).hexdigest() == 'e43bebd4b69c2abe106f04fc552d5c52f015fe51ed23aa8577cc6e0424d84972', 'Transfer checksum mismatch'
+          package = json.loads(gzip.decompress(archive))
+          assert len(package['files']) == 48
+          prepared = {}
+          for name, digest in package['files'].items():
+              path = PurePosixPath(name)
+              assert not path.is_absolute() and '..' not in path.parts
+              assert path.parts[0] not in {'.git', '.github', '.website-publish', 'professional', 'academic', 'site'}
+              assert name not in {'CNAME', '.nojekyll'}
+              target = Path(name)
+              expected = package['previous'][name]
+              if expected is None:
+                  assert not target.exists(), f'Unexpected existing file: {name}'
+              else:
+                  assert target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == expected, f'Website changed since preparation: {name}'
+              content = base64.b64decode(package['blobs'][digest], validate=True)
+              assert hashlib.sha256(content).hexdigest() == digest
+              prepared[target] = content
+          assert Path('CNAME').read_text().strip() == 'www.emmanuelsampson.com'
+          assert Path('professional/index.html').is_file()
+          for target, content in prepared.items():
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(content)
+          for part in parts:
+              part.unlink()
+          Path('.website-publish').rmdir()
+          print(f'Verified and restored {len(prepared)} prepared website files.')
+          PY
+          git diff --check
+      - name: Commit the verified update
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git commit -m 'Publish the approved Quarto academic website'
+          git push origin HEAD:main
