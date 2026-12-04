@@ -14,7 +14,7 @@ title-block-style: none
 
 ::: {.profile}
 ```{=html}
-<img class="profile-photo" src="assets/portrait.jpg" alt="Emmanuel Amissah Sampson" width="640" height="800" fetchpriority="high">
+<img class="profile-photo" src="assets/portrait-academic.jpg" alt="Emmanuel Amissah Sampson" width="800" height="1000" fetchpriority="high">
 ```
 
 Emmanuel Amissah Sampson is a Master of Urban Spatial Analytics candidate in the Department of City and Regional Planning at the University of Pennsylvania’s Stuart Weitzman School of Design. He studies how the location choices of firms and public facilities create spillovers across urban networks, how those choices shape access to everyday services and health care, and how digital technology shapes markets and access to land and services in African cities.

@@ -20,7 +20,7 @@ website:
   site-url: https://www.emmanuelsampson.com
   favicon: assets/favicon.svg
   open-graph:
-    image: assets/portrait.jpg
+    image: assets/portrait-academic.jpg
   search: false
   navbar:
     title: false
